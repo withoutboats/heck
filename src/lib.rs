@@ -36,6 +36,7 @@
 //! 6. Title Case
 //! 7. SHOUTY-KEBAB-CASE
 //! 8. Train-Case
+//! 9. Space case
 #![deny(missing_docs)]
 #![forbid(unsafe_code)]
 #![no_std]
@@ -47,6 +48,7 @@ mod lower_camel;
 mod shouty_kebab;
 mod shouty_snake;
 mod snake;
+mod space;
 mod title;
 mod train;
 mod upper_camel;
@@ -58,6 +60,7 @@ pub use shouty_snake::{
     AsShoutySnakeCase, AsShoutySnakeCase as AsShoutySnekCase, ToShoutySnakeCase, ToShoutySnekCase,
 };
 pub use snake::{AsSnakeCase, AsSnakeCase as AsSnekCase, ToSnakeCase, ToSnekCase};
+pub use space::{AsSpaceCase, ToSpaceCase};
 pub use title::{AsTitleCase, ToTitleCase};
 pub use train::{AsTrainCase, ToTrainCase};
 pub use upper_camel::{
