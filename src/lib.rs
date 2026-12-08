@@ -18,6 +18,15 @@
 //! That is, "HelloWorld" is segmented `Hello|World` whereas "XMLHttpRequest" is
 //! segmented `XML|Http|Request`.
 //!
+//! Digits do not start a new word; they remain attached to the preceding word.
+//! For example, `"v1alpha1"` becomes `"V1alpha1"` in PascalCase.
+//!
+//! ```
+//! use heck::ToPascalCase;
+//!
+//! assert_eq!("v1alpha1".to_pascal_case(), "V1alpha1");
+//! ```
+//!
 //! Characters not within words (such as spaces, punctuations, and underscores)
 //! are not included in the output string except as they are a part of the case
 //! being converted to. Multiple adjacent word boundaries (such as a series of
